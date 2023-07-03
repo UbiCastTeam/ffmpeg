@@ -2,9 +2,9 @@
 
 # PACKAGE INFORMATION
 # name is set in debian/control
-version='6.0-deb11'
+version='6.0-deb12'
 
 # PACKAGE UPLOAD TO MIRIMANAGER INFORMATION
 # mm_api_key is set in environment variable DEB2MM_API_KEY
 mm_project='nudgis'
-mm_branch='ng_unstable/bullseye'
+mm_branch='ng_unstable/bookworm'
