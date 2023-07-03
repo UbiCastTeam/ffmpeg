@@ -1,0 +1,22 @@
+Source: ubicast-ffmpeg
+Section: video
+Priority: optional
+Maintainer: UbiCast <support@ubicast.eu>
+Uploaders: UbiCast <support@ubicast.eu>
+Rules-Requires-Root: no
+Homepage: https://ffmpeg.org/
+Vcs-Git: https://git.ubicast.net/public-projects/ffmpeg.git
+Standards-Version: 4.6.2
+Build-Depends: debhelper, curl, xz-utils
+
+Package: ubicast-ffmpeg
+Architecture: any
+Multi-Arch: foreign
+Depends:
+ ${shlibs:Depends},
+ ${misc:Depends}
+Description: Tools for transcoding, streaming and playing of multimedia files
+ FFmpeg is the leading multimedia framework, able to decode, encode, transcode,
+ mux, demux, stream, filter and play pretty much anything that humans and
+ machines have created. It supports the most obscure ancient formats up to the
+ cutting edge.

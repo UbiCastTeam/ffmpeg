@@ -1,0 +1,13 @@
+#!/usr/bin/make -f
+
+%:
+	dh $@
+
+override_dh_auto_build:
+	echo 'Custom build'
+	curl -sL 'https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-n6.0-latest-linux64-gpl-6.0.tar.xz' -o archive.tar.xz
+	mkdir -pv archive
+	tar -xvf archive.tar.xz -C archive
+	mkdir -pv bin
+	mv archive/*/bin/ffmpeg bin/ffmpeg-ubicast
+	mv archive/*/bin/ffprobe bin/ffprobe-ubicast
