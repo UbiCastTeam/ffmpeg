@@ -1,5 +1,5 @@
 # UbiCast ffmpeg build
 
-Build the `ffmpeg-ubicast` package using the `ffmpeg-n[...]-latest-linux64-gpl-[...].tar.xz ` artifact from:
+Build the `ffmpeg-ubicast` package using an artifact from FFmpeg-Builds:
 
-https://github.com/BtbN/FFmpeg-Builds/releases/tag/latest
+https://github.com/BtbN/FFmpeg-Builds/releases
