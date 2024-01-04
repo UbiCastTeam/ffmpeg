@@ -5,7 +5,7 @@
 
 override_dh_auto_build:
 	echo 'Custom build'
-	curl -sL 'https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2023-10-01-12-50/ffmpeg-n6.0-35-g067ed535f4-linux64-gpl-6.0.tar.xz' -o archive.tar.xz
+	curl -sL 'https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2024-01-03-17-32/ffmpeg-n6.1.1-linux64-gpl-6.1.tar.xz' -o archive.tar.xz
 	mkdir -pv archive
 	tar -xvf archive.tar.xz -C archive
 	mkdir -pv bin
