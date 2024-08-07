@@ -2,7 +2,7 @@
 
 # PACKAGE INFORMATION
 # name is set in debian/control
-version='6.1.1-deb12'
+version='7.0.2-deb12'
 
 # PACKAGE UPLOAD TO MIRIMANAGER INFORMATION
 # mm_api_key is set in environment variable DEB2MM_API_KEY
