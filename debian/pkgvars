@@ -6,5 +6,4 @@ version='7.0.2-deb12'
 
 # PACKAGE UPLOAD TO MIRIMANAGER INFORMATION
 # mm_api_key is set in environment variable DEB2MM_API_KEY
-mm_project='nudgis'
-mm_branch='ng_unstable/bookworm'
+mm_publish[0]='.*\.deb>nudgis/dev.bookworm'
