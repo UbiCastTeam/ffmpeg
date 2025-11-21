@@ -2,8 +2,8 @@
 
 # PACKAGE INFORMATION
 # name is set in debian/control
-version='7.1.1-deb12'
+version='8.0.1-deb13'
 
 # PACKAGE UPLOAD TO MIRIMANAGER INFORMATION
 # mm_api_key is set in environment variable DEB2MM_API_KEY
-mm_publish[0]='.*\.deb>nudgis/dev.bookworm'
+mm_publish[0]='.*\.deb>nudgis/dev.trixie'
