@@ -2,7 +2,7 @@
 
 # PACKAGE INFORMATION
 # name is set in debian/control
-version='8.1.1-deb13'
+version='8.1.2-deb13'
 
 # PACKAGE UPLOAD TO MIRIMANAGER INFORMATION
 # mm_api_key is set in environment variable DEB2MM_API_KEY
